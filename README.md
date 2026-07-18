@@ -125,18 +125,6 @@ Agentic_AI_Research_Paper_Intelligence_System.ipynb
 
 ---
 
-## 📁 Repository Structure
-
-```
-Agentic-Research-Paper-Intelligence-System/
-│
-├── Coding_Blocks_Research_Paper_Intelligence_System.ipynb
-├── requirements.txt
-└── README.md
-```
-
----
-
 ## 🎯 Future Enhancements
 
 - Multi-document reasoning
